@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "repository": "doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software",
+  "tag_name": "v0.4.49",
+  "published_at": "2026-12-25T01:56:45Z",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "ScoreFolio-Windows-0.4.49.zip",
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.49/ScoreFolio-Windows-0.4.49.zip",
+      "size": 111406468,
+      "digest": "sha256:21ed6d73a049118d5122284496724963fa280d1e9cd2726c6367ac82fd7c7f4e"
+    },
+    {
+      "name": "ScoreFolio-Android-0.3.48.apk",
+      "state": "uploaded",
+      "browser_download_url": "https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.49/ScoreFolio-Android-0.3.48.apk",
+      "size": 120141772,
+      "digest": "sha256:84c26ea721e84c1432d93d599a9e831dcf305386b3347c9ac94ea9280c5bd881"
+    }
+  ]
+}
